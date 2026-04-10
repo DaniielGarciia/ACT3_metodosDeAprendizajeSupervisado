@@ -1,4 +1,4 @@
 # Actividad2_BusquedaSistemasBasadosEnReglas
-Actividad 2 - Búsqueda y sistemas basados en reglas
+Actividad 3 - Métodos de aprendizaje supervisado
 
 Presentado por Carlos Daniel Garcia Martinez
